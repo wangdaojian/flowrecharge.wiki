@@ -2,7 +2,7 @@
 
 1. 请求：
 
-    * URI：http://server:post/api/vi/product/list
+    * URI：http://server:port/api/v1/order/add
     * method: POST
     * param:
 
